@@ -7,4 +7,4 @@ Mandelbrot Fractal done with Metal and Swift 3.0 on macOS
 
 
 ![](/images/fractal.gif)
-![](/images/wow.gif)
+
